@@ -3,6 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Bungee&weight=700&size=44&pause=500&color=FF69B4&center=true&vCenter=true&width=1100&height=130&lines=DANDYS+WORLD+SCRIPT+2026;AUTO+FARM+%7C+ESP+%7C+SKILLCHECK;SURVIVE+THE+TWISTED" alt="Dandys World Script 2026" />
 
 <br/>
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/f4930c42-3431-4fe1-9b74-ae94a4687702" />
 
 <img src="https://img.shields.io/badge/Status-UNDETECTED-FF69B4?style=for-the-badge&labelColor=1A1A1A" />
 <img src="https://img.shields.io/badge/Version-v2.0--2026-1A1A1A?style=for-the-badge&labelColor=FF69B4" />
